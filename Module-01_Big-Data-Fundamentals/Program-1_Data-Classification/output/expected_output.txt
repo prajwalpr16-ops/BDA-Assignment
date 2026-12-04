@@ -1,0 +1,7 @@
+Expected structure (exact byte sizes vary with file contents):
+Structured (CSV): <bytes> bytes (<KB> KB)
+Semi-Structured (JSON): <bytes> bytes (<KB> KB)
+Unstructured (TXT): <bytes> bytes (<KB> KB)
+CSV Columns: ['customer_id', 'name', 'email', 'city', 'purchase_amount'] | Rows: 3
+JSON Records: 2
+Text Review Lines: 3

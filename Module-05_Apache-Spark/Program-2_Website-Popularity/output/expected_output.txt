@@ -1,0 +1,6 @@
+Top 5 Most Visited Pages:
+ /home      7
+ /products  6
+ /about     2
+ /services  2
+ /contact   2

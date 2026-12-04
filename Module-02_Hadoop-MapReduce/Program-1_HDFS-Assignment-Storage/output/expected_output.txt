@@ -1,0 +1,5 @@
+Expected final state:
+- /university/CSE exists (empty after move)
+- /university/ISE exists (ise_assign.txt deleted)
+- /university/ECE/ece_assign.txt exists
+- /university/Submitted/cse_assign.txt exists

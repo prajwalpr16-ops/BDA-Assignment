@@ -1,0 +1,4 @@
+customer_id,name,email,city,purchase_amount
+1,Asha,asha@example.com,Davangere,2500
+2,Rahul,rahul@example.com,Bengaluru,4200
+3,Sneha,sneha@example.com,Mysuru,1800

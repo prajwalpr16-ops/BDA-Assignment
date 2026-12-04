@@ -1,0 +1,4 @@
+Final collection contains exactly 3 documents:
+101 Python Programming, John Doe, 450
+102 Database Management Systems, Raghu Ram, 550
+103 Java Programming, James Gosling, 600

@@ -1,0 +1,4 @@
+Filtered query (salary > 50000):
+101 Rahul IT 60000
+103 Anil Finance 75000
+104 Sneha IT 52000

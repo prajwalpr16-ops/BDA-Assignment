@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.log
+output/logs/*
+output/screenshots/*

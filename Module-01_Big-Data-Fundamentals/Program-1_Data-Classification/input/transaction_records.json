@@ -1,0 +1,4 @@
+[
+  {"transaction_id":"T1001","customer":{"id":1,"city":"Davangere"},"payment":{"method":"UPI","amount":2500}},
+  {"transaction_id":"T1002","customer":{"id":2,"city":"Bengaluru"},"payment":{"method":"Card","amount":4200}}
+]
